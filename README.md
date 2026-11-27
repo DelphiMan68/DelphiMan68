@@ -1,86 +1,50 @@
-# Hi, I'm Shaahin Ashayeri 👋
+# Shaahin Ashayeri
+### Independent Software Engineer · Software Architect · Open-Source Developer
 
-### Software Engineer · Software Builder · Open Source
+I design and build software that solves real-world problems — from reusable developer libraries and engineering tools to complex software systems and specialized applications.
 
-I'm a software engineer passionate about turning ideas into practical, reliable, and maintainable software.
+My work focuses on turning ideas into practical, reliable, and maintainable solutions through thoughtful architecture, clean implementation, and attention to engineering details.
 
-I enjoy designing software architecture, building developer tools and reusable libraries, solving challenging engineering problems, and turning complex ideas into simple and usable solutions.
+### What I Do
 
-I don't limit myself to a specific programming language or technology. I choose the tools and technologies that best fit the problem and the solution.
+- **Software Engineering & Architecture** — Designing scalable, modular, and maintainable software systems.
+- **Developer Libraries & Frameworks** — Building reusable components, libraries, and tools that simplify software development.
+- **Delphi & Free Pascal Development** — Creating native software, cross-platform libraries, and advanced Object Pascal solutions.
+- **API & Backend Engineering** — Designing API clients, communication layers, integration tools, and backend infrastructure.
+- **Financial & Technical Software** — Developing tools and systems for financial markets, technical analysis, and data processing.
+- **Database-Driven Applications** — Building reliable applications with efficient data management and integration.
+- **Programming Language & Execution Engines** — Exploring interpreters, scripting engines, and language integration.
 
-![Gmail Badge](https://img.shields.io/badge/-shaahin.ashayeri@gmail.com-D14836?style=flat&logo=Gmail&logoColor=white)
-[![Telegram Badge](https://img.shields.io/badge/-sha_313-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/SHA_313)
+### Engineering Principles
 
----
+I believe great software is built on more than just code.
 
-## 🛡️ Resilience4D
+My approach emphasizes:
 
-**Resilience4D** is a Delphi and Free Pascal library designed to improve application reliability by providing reusable resilience mechanisms for handling failures and unexpected conditions. It helps developers build more robust applications by making it easier to manage errors, handle transient failures, and implement fault-tolerant behavior.
+- Clean architecture and well-designed APIs
+- Simplicity without sacrificing capability
+- Reliability, performance, and maintainability
+- Reusability and thoughtful abstraction
+- Compatibility and practical engineering
+- Continuous learning and technical experimentation
 
----
+I value solutions that are not only functional today but also understandable, extensible, and dependable in the long term.
 
-## 🔌 WebSocket4D
+### Open Source & Innovation
 
-**WebSocket4D** is a WebSocket client and server library for Delphi and Free Pascal, designed to simplify real-time, bidirectional communication between applications. It provides a foundation for building interactive systems such as chat applications, live data feeds, monitoring tools, and network-based applications that require fast communication between clients and servers. The project aims to make WebSocket integration straightforward for Pascal developers.
+This GitHub profile is where I share my engineering work, reusable libraries, developer tools, experiments, and complete software projects.
 
----
+Some repositories address practical development challenges; others explore new approaches, technologies, and engineering possibilities.
 
-## 📈 PineEngine
+I continuously develop, refine, and expand this collection with a focus on creating software that other developers can genuinely use and benefit from.
 
-**PineEngine** is an open-source Pine Script interpreter written in Delphi and Free Pascal, designed to bring TradingView indicator logic into standalone applications. It enables developers to execute Pine Script code, process market data, and retrieve results in JSON format, making it useful for building trading tools, financial data analysis systems, and custom applications. With support for both native Pascal integration and a DLL interface for other programming languages, PineEngine aims to make Pine Script execution accessible beyond the TradingView platform.
+### Beyond the Code
 
----
+I'm particularly interested in software architecture, programming language design, financial technology, automation, system integration, and the evolving landscape of software engineering.
 
-## 🧠 What I Build
-
-- 🛠️ Developer tools and reusable libraries
-- 📊 Technical analysis and financial software
-- ⚙️ Backend systems and APIs
-- 🧩 Software components and frameworks
-- 🗄️ Database-driven applications
-- 🌐 Web applications and modern software systems
-- 🔬 Experimental and research-oriented projects
-- 💡 Software products from idea to implementation
-
----
-
-## 🏗️ Engineering Philosophy
-
-I believe good software should be:
-
-**Simple · Reliable · Maintainable · Practical**
-
-I care about clean architecture, readable code, thoughtful APIs, performance, and creating software that can evolve as requirements change.
-
-For me, software engineering is not only about writing code.
-
-It's about understanding the problem, designing the right solution, and building something that remains useful over time.
+I enjoy exploring challenging ideas, understanding problems at their foundations, and transforming them into well-engineered solutions.
 
 ---
 
-## 🌱 Open Source
+**Building useful software. Solving meaningful problems. Engineering for the long term.**
 
-I enjoy creating and sharing software that can be useful to other developers.
-
-My repositories include libraries, developer tools, software components, experiments, and complete projects.
-
-Some projects are built to solve specific engineering problems, while others are created to explore new ideas and possibilities.
-
----
-
-## 📌 Currently
-
-- Building developer tools and reusable software libraries
-- Working on TA-Lib4D and PineScript4D
-- Exploring new ideas in software engineering and financial technology
-- Turning complex technical concepts into practical software
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in software engineering, developer tools, open source, financial technology, and challenging technical problems.
-
-If you find something useful here, feel free to explore the repositories, use the projects, and share your feedback.
-
-**Building software that solves real problems.**
